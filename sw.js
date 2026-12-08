@@ -1,5 +1,5 @@
 const PREFIX = "flicker-quilt-";
-const CACHE_NAME = PREFIX + "v1";
+const CACHE_NAME = PREFIX + "v2";
 const FILES = [
   "./", "./index.html", "./manifest.webmanifest",
   "./icon-192.png", "./icon-512.png", "./xlsx.full.min.js"
